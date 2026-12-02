@@ -8,6 +8,7 @@ import { SITE } from "@/lib/data";
 
 export const NAV_LINKS = [
   { label: "Work", href: "/works" },
+  { label: "Videos", href: "/videos" },
   { label: "Services", href: "/services" },
   { label: "Pricing", href: "/pricing" },
   { label: "About", href: "/about" },

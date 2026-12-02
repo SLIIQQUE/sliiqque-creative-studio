@@ -1,5 +1,5 @@
 import Img from "./Img";
-import ReelRail from "./ReelRail";
+// import ReelRail from "./ReelRail"; // showreel section is commented out below
 import Reveal from "./Reveal";
 import CountUp from "./CountUp";
 import Awards from "./Awards";
@@ -16,9 +16,9 @@ import { HOME_FAQ } from "@/data/services";
 import { getJournalCards } from "@/lib/journal";
 import { getHeroFrames } from "@/lib/hero";
 import { getWorkEntries, workTuple } from "@/lib/works";
-import { getVideos, reelOf, videoSchema } from "@/lib/videos";
+// import { getVideos, reelOf, videoSchema } from "@/lib/videos";
 import { countWord } from "@/lib/site-facts";
-import JsonLd from "./JsonLd";
+// import JsonLd from "./JsonLd";
 import { CONTENT_UPDATED, PRODUCT_ENGINEERING, displayDate } from "@/lib/seo";
 
 const [FIRST, ...AFTER] = ABOUT.body.split(". ");
@@ -44,10 +44,10 @@ const FACTS: [label: string, value: string, note: string][] = [
 const STRIP = ["AI commercials", "AI UGC", "Digital humans", "AI photography", "Fashion imagery", "Brand launches"];
 
 export default async function Home() {
-  const [{ cards }, heroFrames, workEntries, allVideos] = await Promise.all([getJournalCards(), getHeroFrames(), getWorkEntries(), getVideos()]);
-  const reel = reelOf(allVideos);
-  // The showreel takes slot 03 when it exists, so the section numbers after it shift by one.
-  const n = (i: number) => String(i + (reel.length ? 1 : 0)).padStart(2, "0");
+  const [{ cards }, heroFrames, workEntries] = await Promise.all([getJournalCards(), getHeroFrames(), getWorkEntries()]);
+  // To bring the showreel back: restore the commented imports, add getVideos() here, set reel = reelOf(allVideos) and uncomment the section.
+  // While it is hidden the section numbers do not shift. When it returns, n shifts by one again (i + (reel.length ? 1 : 0)).
+  const n = (i: number) => String(i).padStart(2, "0");
   return (
     <>
       <section className="hero">
@@ -169,6 +169,7 @@ export default async function Home() {
         </div>
       </section>
 
+      {/* Showreel section hidden for now (kept for later):
       {reel.length > 0 && (
         <section className="sec" id="showreel">
           <JsonLd data={reel.map((v) => videoSchema(v, "/"))} />
@@ -182,6 +183,7 @@ export default async function Home() {
           </div>
         </section>
       )}
+      */}
 
       <section className="sec sec--services" id="services">
         <div className="container">
