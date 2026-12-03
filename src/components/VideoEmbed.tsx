@@ -4,7 +4,7 @@ import { track } from "@vercel/analytics";
 import { useState } from "react";
 
 /** Click-to-load YouTube embed: no third-party request until played, which keeps pages fast and cookie-free until the visitor chooses. */
-export default function VideoEmbed({ youtubeId, title, portrait = false }: { youtubeId: string; title: string; portrait?: boolean }) {
+export default function VideoEmbed({ youtubeId, title, portrait = false, overlay }: { youtubeId: string; title: string; portrait?: boolean; overlay?: React.ReactNode }) {
   const [on, setOn] = useState(false);
   // Landscape films get the sharp 1280px thumbnail when YouTube made one; it answers a 120px placeholder when it did not.
   const [thumb, setThumb] = useState(portrait ? "hqdefault" : "maxresdefault");
@@ -25,6 +25,7 @@ export default function VideoEmbed({ youtubeId, title, portrait = false }: { you
             onError={() => setThumb("hqdefault")}
           />
           <span className="video__icon" aria-hidden="true" />
+          {overlay}
         </button>
       )}
     </div>
