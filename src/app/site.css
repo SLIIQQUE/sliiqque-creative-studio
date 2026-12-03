@@ -2592,19 +2592,33 @@ main [id^="rail-"] { scroll-margin-top: 110px; }
 
 /* ---------- Videos ---------- */
 .video--portrait { aspect-ratio: 9 / 16; max-width: 360px; }
-.vgrid__filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.vgrid__filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
 .vgrid__chip { padding: 9px 16px; border: 1px solid var(--line); border-radius: var(--radius-pill); background: none; color: inherit; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; transition: background .25s, color .25s, border-color .25s; }
 .vgrid__chip:hover { border-color: var(--ink); }
 .vgrid__chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
-.vgrid { display: grid; gap: 44px 20px; margin-bottom: 44px; }
-.vgrid--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.vgrid--tall { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.vgrid--tall .video--portrait { max-width: none; }
 .vgrid__type { margin-top: 14px; font-size: 10px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--text-2); }
 .vgrid__title { margin-top: 6px; font-size: 18px; line-height: 1.25; }
 .vgrid__desc { margin-top: 8px; font-size: 14px; line-height: 1.55; color: var(--text); max-width: 52ch; }
-@media (max-width: 900px) { .vgrid--tall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 760px) { .vgrid--wide { grid-template-columns: 1fr; } .vgrid--tall { grid-template-columns: 1fr; max-width: none; } }
+
+/* Videos page: the latest film large, then every other film in date order in rows of equal height (any mix of shapes). */
+.vlatest { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(14px, 2vw, 26px); margin-bottom: clamp(36px, 5vw, 64px); border-radius: calc(var(--radius-card) + 8px); color: #fff;
+  background: radial-gradient(60% 90% at 0% 0%, rgba(249, 115, 22, .28), transparent 62%), radial-gradient(50% 80% at 100% 100%, rgba(139, 92, 246, .3), transparent 65%), var(--ink); }
+.vlatest--tall { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); }
+.vlatest__media .video--portrait { max-width: none; }
+.vlatest__text { padding: clamp(0px, 1vw, 12px) clamp(0px, 2vw, 28px) clamp(0px, 1vw, 12px) 0; }
+.vlatest__kicker { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: 10px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 255, 255, .6); }
+.vlatest__kicker span { padding: 6px 11px; border-radius: var(--radius-pill); background: var(--accent); color: #fff; }
+.vlatest__title { margin-top: 18px; color: #fff; font-size: clamp(26px, 3.4vw, 46px); line-height: 1; letter-spacing: -.03em; text-transform: uppercase; }
+.vlatest__desc { margin-top: 16px; max-width: 46ch; font-size: 15px; line-height: 1.65; color: rgba(255, 255, 255, .72); }
+.vlatest__type { margin-top: 22px; font-size: 10px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 255, 255, .5); }
+/* Justified rows: each film's width follows its shape, so every film in a row is the same height. The filler keeps a short last row from stretching. */
+.vflow { --row-h: clamp(210px, 23vw, 330px); display: flex; flex-wrap: wrap; gap: 40px 20px; }
+.vflow::after { content: ""; flex: 999 1 0; }
+.vflow__item { flex: var(--ar) 1 calc(var(--ar) * var(--row-h)); min-width: 0; }
+.vflow__item .video, .vflow__item .video--portrait { width: 100%; max-width: none; aspect-ratio: var(--ar); }
+@media (max-width: 900px) { .vlatest, .vlatest--tall { grid-template-columns: 1fr; } .vlatest__text { padding: 4px 6px 10px; } }
+/* Phones: one film per row at full width. */
+@media (max-width: 760px) { .vflow { flex-direction: column; flex-wrap: nowrap; gap: 32px; } .vflow::after { display: none; } .vflow__item { flex: none; } }
 
 /* ---------- Notice bar ---------- */
 .notice {
