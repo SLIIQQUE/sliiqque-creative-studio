@@ -10,16 +10,13 @@ const nice = (d?: string) => {
   return Number.isNaN(t) ? "" : new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 };
 
-/** Films by upload date, newest first. A stable sort, so films with the same date keep the order set in the admin. */
-const newestFirst = (items: Item[]) => items.map((v, i) => ({ v, i })).sort((a, b) => (b.v.uploadDate ?? "").localeCompare(a.v.uploadDate ?? "") || a.i - b.i).map((x) => x.v);
-
 function Latest({ v }: { v: Item }) {
   const portrait = v.orientation === "portrait";
   return (
     <article className={`vlatest${portrait ? " vlatest--tall" : ""}`}>
       <div className="vlatest__media"><VideoEmbed youtubeId={v.youtubeId} title={v.title} portrait={portrait} /></div>
       <div className="vlatest__text">
-        <p className="vlatest__kicker"><span>Latest film</span>{nice(v.uploadDate) ? <time dateTime={v.uploadDate}>{nice(v.uploadDate)}</time> : null}</p>
+        <p className="vlatest__kicker"><span>Featured film</span>{nice(v.uploadDate) ? <time dateTime={v.uploadDate}>{nice(v.uploadDate)}</time> : null}</p>
         <h2 className="vlatest__title">{v.title}</h2>
         {v.description ? <p className="vlatest__desc">{v.description}</p> : null}
         <p className="vlatest__type">{v.type}</p>
@@ -32,7 +29,7 @@ const GAP = 12;
 const ratio = (v: Item) => (v.orientation === "portrait" ? 9 / 16 : 16 / 9);
 
 /**
- * Splits films (in date order) into rows that each fill the full width at one shared height, so the layout has no blank space.
+ * Splits films (in admin order) into rows that each fill the full width at one shared height, so the layout has no blank space.
  * Dynamic programming picks the breaks that keep every row, the last included, closest to the target height.
  */
 function rowsFor(items: Item[], width: number): Item[][] {
@@ -73,12 +70,12 @@ function Tile({ v }: { v: Item }) {
 }
 
 /**
- * All films, newest first, with a filter by type. The newest is shown large as "Latest film".
- * The rest follow in date order as a gapless mosaic: rows that fill the full width, each film at its own shape.
+ * All films in the order set on the admin Videos page, with a filter by type. The first is shown large as "Featured film".
+ * The rest follow in the same order as a gapless mosaic: rows that fill the full width, each film at its own shape.
  */
 export default function VideoGrid({ items, types }: { items: Item[]; types: string[] }) {
   const [type, setType] = useState("All");
-  const shown = newestFirst(items.filter((v) => type === "All" || v.type === type));
+  const shown = items.filter((v) => type === "All" || v.type === type);
   const [latest, ...rest] = shown;
   const box = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(1380);
