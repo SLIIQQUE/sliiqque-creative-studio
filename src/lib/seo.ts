@@ -70,7 +70,7 @@ export function trimDesc(text: string, max = 155): string {
 }
 
 /** Date the site content last changed (sitemap lastModified). Bump it when copy changes; a build alone is not a change. */
-export const CONTENT_UPDATED = "2026-10-29";
+export const CONTENT_UPDATED = "2026-12-23";
 
 /**
  * Social preview for a public/img asset. Points at a static, pre-cropped 1200x630 JPEG in
@@ -159,7 +159,6 @@ export function organizationSchema() {
     telephone: "+2347041000085",
     address: { "@type": "PostalAddress", addressLocality: "Lagos", addressRegion: "Lagos State", addressCountry: "NG" },
     geo: { "@type": "GeoCoordinates", latitude: 6.5244, longitude: 3.3792 },
-    priceRange: "From ₦75,000",
     areaServed: [{ "@type": "City", name: "Lagos" }, { "@type": "Country", name: "Nigeria" }, { "@type": "Continent", name: "Africa" }, "Worldwide"],
     knowsAbout: [
       "AI commercials", "AI UGC", "digital humans", "AI product photography", "brand launches", "visual campaigns",

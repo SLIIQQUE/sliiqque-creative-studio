@@ -45,11 +45,11 @@ export default function ContactPage() {
             <div className="field"><label htmlFor="f-email">email address</label><input id="f-email" name="email" type="email" placeholder="Your email address" required {...mcp("The email address the studio should reply to")} /></div>
             <div className="field"><label htmlFor="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" placeholder="Your phone number" {...mcp("Optional phone or WhatsApp number")} /></div>
             <div className="field"><label htmlFor="f-type">project type</label><Select id="f-type" name="type" placeholder="Select…" options={C.types} hint="The kind of project, chosen from the listed options" /></div>
-            <div className="field field--full"><label htmlFor="f-budget">project budget range</label><Select id="f-budget" name="budget" placeholder="Ex: $2000-5000" options={C.budgets} hint="The budget range, chosen from the listed options" /></div>
+            <div className="field field--full"><label htmlFor="f-budget">what are you after?</label><Select id="f-budget" name="budget" placeholder="Choose one" options={C.budgets} hint="The kind of work, chosen from the listed options" /></div>
             <div className="field field--full field--msg"><label htmlFor="f-msg">message</label><textarea id="f-msg" name="message" placeholder="Write your project details/message" required {...mcp("What the sender wants made, for which product or brand, and any deadline")} /></div>
           </DemoForm>
         </Reveal>
-        <div className="container"><SocialFollow placement="contact" heading="Prefer to look first?" sub="See the latest production notes and price breakdowns before you write to us." /></div>
+        <div className="container"><SocialFollow placement="contact" heading="Prefer to look first?" sub="See the latest production notes and production breakdowns before you write to us." /></div>
       </section>
     </>
   );

@@ -5,8 +5,8 @@ import { pageMeta, shareImg } from "@/lib/seo";
 const PATH = "/ai-ugc-ads-lagos";
 
 export const metadata = pageMeta({
-  title: "AI UGC Ads Lagos from ₦150,000 a Month",
-  description: "AI UGC ads and identity-locked digital humans for Lagos brands. Retainers from ₦150,000 ($280) a month. Custom digital human ₦150,000. Start now.",
+  title: "AI UGC Ads in Lagos",
+  description: "AI UGC ads and identity-locked digital humans for Lagos brands. Monthly retainers and custom digital humans. Get a quote.",
   path: PATH,
   keywords: ["AI UGC ads Lagos", "AI UGC ads Nigeria", "digital humans for brands Nigeria", "AI spokesperson Nigeria"],
   image: { url: shareImg("digital-human-woman-portrait.jpg"), alt: "AI UGC from Lagos: identity-locked digital human portrait" },
@@ -19,8 +19,7 @@ export default function Page() {
       service="ai-ugc-digital-humans"
       h1="AI UGC ads in Lagos"
       breadcrumbName="AI UGC Ads in Lagos"
-      offer={{ name: "AI UGC retainer", ngn: "150000", usd: "280" }}
-      lead={<p>SLIIQQUE is a Lagos creative studio that builds identity-locked digital humans and produces vertical UGC-style video for TikTok, Instagram Reels and Meta. Retainers start at ₦150,000 (US$280) a month, and a custom digital human is ₦150,000 (US$280).</p>}
+      lead={<p>SLIIQQUE is a Lagos creative studio that builds identity-locked digital humans and produces vertical UGC-style video for TikTok, Instagram Reels and Meta. It is available as a monthly retainer, and a custom digital human can be ordered on its own.</p>}
       who={[
         "Lagos DTC, beauty, fashion, wellness, food and e-commerce brands that need a steady flow of short-form ads",
         "Brands that want one consistent on-screen spokesperson across every ad",
@@ -34,7 +33,7 @@ export default function Page() {
         </>,
       }}
       faqs={[
-        { q: "How much do AI UGC ads cost in Lagos?", a: "SLIIQQUE retainers start at ₦150,000 (US$280) a month. A custom, identity-locked digital human is ₦150,000 (US$280) as a one-off project and is included in the Growth retainer at ₦350,000 (US$650) a month. Prices exclude taxes." },
+        { q: "How much do AI UGC ads cost in Lagos?", a: "Every quote is written to your brief. A custom, identity-locked digital human can be a one-off project and one is included in the Growth retainer." },
         { q: "Will the same digital human appear in every ad?", a: "Yes. Each custom digital human has a permanent identity profile reused in every generation, and it is exclusive to you." },
         { q: "Do you create fake customer reviews?", a: "No. Digital humans are synthetic people and are not presented as real customers." },
         { q: "How soon is the first batch?", a: "The first batch is delivered within 7 days of the cycle starting, then in batches agreed in a monthly content plan." },

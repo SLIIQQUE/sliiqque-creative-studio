@@ -3,7 +3,7 @@ import raw from "@/data/content.json";
 export type Work = [slug: string, name: string, category: string, service: string, year: string, img: string, alt: string];
 export type Blog = [slug: string, date: string, category: string, title: string, img: string];
 export type Service = [title: string, desc: string, tags: string[], img: string, alt: string];
-export type Plan = [name: string, desc: string, price: string, features: string[], dark: boolean, priceUsd: string];
+export type Plan = [name: string, desc: string, features: string[], featured: boolean];
 export type Stat = [n: number, sign: string, caption: string];
 export type PostGroup = [heading: string, subs: [string, string[]][]];
 
@@ -36,7 +36,7 @@ export const LEGAL = legalRaw as unknown as Record<"terms" | "policies" | "priva
 
 export const SECTION_SUB = raw.SECTION_SUB;
 export type Row = [title: string, sub: string, desc: string, tag: string];
-export type ProjectRow = [title: string, sub: string, desc: string, priceNgn: string, priceUsd: string];
+export type ProjectRow = [title: string, sub: string, desc: string];
 export const PROCESS_ROWS = raw.PROCESS_ROWS as Row[];
 export const PROJECT_ROWS = raw.PROJECT_ROWS as ProjectRow[];
 export const PROJECTS_INTRO = raw.PROJECTS_INTRO as string;

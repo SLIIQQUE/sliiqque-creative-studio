@@ -59,7 +59,7 @@ export default function ServiceIndex() {
                       {page.included.slice(0, 4).map((x) => <li key={x}>{x}</li>)}
                     </ul>
                     <div className="svc-acc__meta">
-                      <span>{page.priceLabel} <strong>{page.priceNgn}</strong></span>
+                      <span>Quoted to your brief</span>
                       <span>{page.timeline}</span>
                     </div>
                     <Link className="svc-acc__link" href={`/services/${page.slug}`}>Explore {title} <span aria-hidden="true">↗</span></Link>

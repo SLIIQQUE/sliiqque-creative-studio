@@ -72,7 +72,7 @@ export function runChecks(i: CheckInput): CheckResult[] {
   add("guarantees", "warn", guaranteeHits.length === 0, guaranteeHits.length ? `Guarantee language: ${where(guaranteeHits)}` : "No guarantee language");
 
   const body = all.find(([l]) => l === "body")?.[1] ?? "";
-  add("typed-price", "warn", !TYPED_PRICE.test(body), TYPED_PRICE.test(body) ? "A price is typed into the body. Use a price token so it stays in step with the rate card." : "No typed prices");
+  add("typed-price", "warn", !TYPED_PRICE.test(body), TYPED_PRICE.test(body) ? "A price is typed into the body. The site does not publish prices, so remove it." : "No typed prices");
 
   const variantHits = all.filter(([, t]) => [...t.matchAll(BRAND_VARIANT)].some((m) => m[0] !== BRAND_NAME)).map(([l]) => l);
   add("brand-name", "warn", variantHits.length === 0, variantHits.length ? `Write the name as ${BRAND_NAME} in ${where(variantHits)}` : "Brand name spelled correctly");

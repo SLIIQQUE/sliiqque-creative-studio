@@ -3,7 +3,7 @@ import OutLink from "./OutLink";
 import { SITE } from "@/lib/data";
 
 /** "Follow the studio" block: the web to social half of the traffic loop. Handles come from SITE.social, the one owner list. */
-export default function SocialFollow({ placement, heading = "Follow the studio", sub = "New production notes, price breakdowns and identity-lock tests, posted as we make them." }: { placement: string; heading?: string; sub?: string }) {
+export default function SocialFollow({ placement, heading = "Follow the studio", sub = "New production notes, production breakdowns and identity-lock tests, posted as we make them." }: { placement: string; heading?: string; sub?: string }) {
   return (
     <Reveal className="follow">
       <div className="follow__text">

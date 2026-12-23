@@ -1,3 +1,4 @@
+import QuoteButtons from "@/components/pricing/QuoteButtons";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -68,15 +69,11 @@ export default async function ServicePage({ params }: Props) {
             provider: { "@id": ORG_ID },
             areaServed: ["Nigeria", "Africa", "Worldwide"],
             ...(s.gallery ? { image: s.gallery.map((g) => abs(`/img/${g.id}`)) } : {}),
-            offers: [
-              { "@type": "Offer", name: `${s.priceLabel} (NGN)`, priceCurrency: "NGN", price: s.priceNgn.replace(/[^\d]/g, ""), url: abs("/pricing") },
-              { "@type": "Offer", name: `${s.priceLabel} (USD)`, priceCurrency: "USD", price: s.priceUsd.replace(/[^\d]/g, ""), url: abs("/pricing") },
-            ],
           },
           faqSchema(s.faqs),
         ]}
       />
-      <PageHero h1={s.h1} sub={`${s.priceLabel} ${s.priceNgn} (${s.priceUsd}) · ${s.timeline}`} className="page-hero--legal" h1Class="t-h3" breadcrumb={breadcrumb} />
+      <PageHero h1={s.h1} sub={`Quoted to your brief · ${s.timeline}`} className="page-hero--legal" h1Class="t-h3" breadcrumb={breadcrumb} />
       <section className="sec legal">
         <Reveal className="split" visible>
           <h2 className="t-h4">The short answer</h2>
@@ -102,10 +99,11 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </Reveal>
         <Reveal className="split">
-          <h2 className="t-h4">Pricing and timeline</h2>
+          <h2 className="t-h4">Quote and timeline</h2>
           <div>
-            <p><strong>{s.priceLabel}:</strong> {s.priceNgn} for Nigerian clients, {s.priceUsd} for international clients. Timeline: {s.timeline}.</p>
-            <p>Prices exclude taxes. Two revision rounds are included. See <Link href="/pricing">all retainers and projects</Link>, the <Link href="/policies">Studio Policies</Link> and the <Link href="/terms">Terms &amp; Conditions</Link>.</p>
+            <p>Every quote is written to your brief and sent within one working day. Timeline: {s.timeline}.</p>
+            <QuoteButtons subject={s.name} start />
+            <p>Quotes exclude taxes. Two revision rounds are included. See <Link href="/pricing">all retainers and projects</Link>, the <Link href="/policies">Studio Policies</Link> and the <Link href="/terms">Terms &amp; Conditions</Link>.</p>
           </div>
         </Reveal>
         <VideoBlock path={`/services/${s.slug}`} />

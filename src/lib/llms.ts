@@ -33,14 +33,14 @@ export function llmsTxt(journal: { slug: string; title: string }[], works: LlmsW
     "## Services",
     "",
     ...SERVICE_PAGES.map((s) => `- [${s.name}](${SITE_URL}/services/${s.slug}): ${s.description}`),
-    `- [AI Commercials in Lagos](${SITE_URL}/ai-commercials-lagos): AI commercial from ₦350,000 ($650), 7 days`,
-    `- [AI UGC Ads in Lagos](${SITE_URL}/ai-ugc-ads-lagos): retainers from ₦150,000 ($280) a month`,
-    `- [AI Product Photography in Lagos](${SITE_URL}/ai-product-photography-lagos): Product Photo Pack, 5 SKUs, from ₦75,000 ($140), 5 working days`,
+    `- [AI Commercials in Lagos](${SITE_URL}/ai-commercials-lagos): AI commercials, 7 days`,
+    `- [AI UGC Ads in Lagos](${SITE_URL}/ai-ugc-ads-lagos): UGC-style video and digital humans`,
+    `- [AI Product Photography in Lagos](${SITE_URL}/ai-product-photography-lagos): Product Photo Pack, 5 SKUs, 5 working days`,
     "",
     "## Pricing, FAQ and policies",
     "",
-    `- [Pricing](${SITE_URL}/pricing): monthly retainers and one-off projects in NGN and USD`,
-    `- [FAQ](${SITE_URL}/faq): answers on cost, turnaround, revisions, usage rights, logos and AI disclosure`,
+    `- [Pricing](${SITE_URL}/pricing): what is included in retainers and projects, and how to get a quote`,
+    `- [FAQ](${SITE_URL}/faq): answers on quoting, turnaround, revisions, usage rights, logos and AI disclosure`,
     `- [Glossary](${SITE_URL}/glossary): definitions of AI commercial, AI UGC, digital human, identity lock, storyboard, grade, cutdown and retainer`,
     `- [Studio Policies](${SITE_URL}/policies): revisions, turnaround, retainers, usage rights, AI content, likeness`,
     `- [Terms & Conditions](${SITE_URL}/terms)`,
@@ -67,22 +67,22 @@ export function llmsTxt(journal: { slug: string; title: string }[], works: LlmsW
   ].join("\n");
 }
 
-/** Full plain-text reference: services, prices, policies and FAQ. */
+/** Full plain-text reference: services, packages, policies and FAQ. */
 export function llmsFullTxt(works: LlmsWork[]): string {
   const lines: string[] = [...head];
   lines.push("## Topics", "", KEYWORDS.join(", "), "", "## Services", "");
   for (const s of SERVICE_PAGES) {
-    lines.push(`### ${s.name}`, "", s.answer, "", `Page: ${SITE_URL}/services/${s.slug}`, `Price: ${s.priceLabel} ${s.priceNgn} (${s.priceUsd}). Timeline: ${s.timeline}.`, "", "Who it is for:");
+    lines.push(`### ${s.name}`, "", s.answer, "", `Page: ${SITE_URL}/services/${s.slug}`, `Quoted to the brief. Timeline: ${s.timeline}.`, "", "Who it is for:");
     s.forWho.forEach((x) => lines.push(`- ${x}`));
     lines.push("", "Included:");
     s.included.forEach((x) => lines.push(`- ${x}`));
     lines.push("");
   }
-  lines.push("## Pricing (launch pricing, prices exclude taxes)", "", "Monthly retainers:", "");
-  PLANS.forEach(([name, desc, ngn, feats, , usd]) => lines.push(`- ${name}: ${ngn} / ${usd} per month. ${desc} Includes: ${feats.join("; ")}.`));
+  lines.push("## Packages (quoted to the brief, within one working day)", "", "Monthly retainers:", "");
+  PLANS.forEach(([name, desc, feats]) => lines.push(`- ${name}: ${desc} Includes: ${feats.join("; ")}.`));
   lines.push("", "One-off projects:", "");
-  PROJECT_ROWS.forEach(([name, sub, desc, ngn, usd]) => lines.push(`- ${name}: ${ngn} / ${usd} (${sub}). ${desc}`));
-  lines.push("", "Add-ons: extra video ₦40,000 / $75; extra still ₦5,000 / $10; extra revision round ₦15,000 / $30; paid-ad licensing +30% of the monthly fee (included on Scale); rush +50%.", "");
+  PROJECT_ROWS.forEach(([name, sub, desc]) => lines.push(`- ${name} (${sub}). ${desc}`));
+  lines.push("", "Add-on fees are set out in the Studio Policies.", "");
   lines.push("## Policy summary", "",
     "- Revisions: two rounds per deliverable batch.",
     "- Payment: one-off projects 50% deposit and 50% on delivery; retainers billed monthly in advance, month to month with 30 days' notice.",

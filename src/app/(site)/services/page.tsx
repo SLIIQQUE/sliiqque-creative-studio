@@ -10,7 +10,7 @@ import { abs, breadcrumbSchema, ORG_ID, pageMeta, PRODUCT_ENGINEERING, shareImg 
 export const metadata = pageMeta({
   title: "Creative Services: AI Ads & Photography",
   description:
-    "AI commercials, AI UGC, digital humans, AI product photography and brand launches from SLIIQQUE in Lagos. Start a project from ₦150,000 a month.",
+    "AI commercials, AI UGC, digital humans, AI product photography and brand launches from SLIIQQUE in Lagos. Get a quote within one working day.",
   path: "/services",
   keywords: ["AI creative studio Lagos", "AI advertising studio Africa", "creative studio Lagos", "AI video ads agency Lagos"],
   image: { url: shareImg("digital-human-portrait-wide.jpg"), alt: "SLIIQQUE Studio: identity-locked photorealistic AI digital human portrait" },
@@ -56,7 +56,7 @@ export default function ServicesPage() {
                     <div className="svc-row__main">
                       <h2 className="svc-row__name">{s.name}</h2>
                       <p>{s.answer.split(". ")[0]}.</p>
-                      <p className="svc-row__meta"><strong>{s.priceLabel} {s.priceNgn}</strong> ({s.priceUsd}) · {s.timeline}</p>
+                      <p className="svc-row__meta"><strong>Quoted to your brief</strong> · {s.timeline}</p>
                     </div>
                     {img && <div className="svc-row__img"><Img id={img.id} w={320} h={400} alt={img.alt} /></div>}
                     <span className="svc-row__go" aria-hidden="true"><IconArrow /></span>

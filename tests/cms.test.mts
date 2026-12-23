@@ -68,10 +68,8 @@ test("docToText, headings and reading time", () => {
   assert.equal(readingMinutes("short"), 1);
 });
 
-test("price tokens resolve from the data module", () => {
-  assert.match(resolvePrice("starter-retainer"), /150,000/);
-  assert.match(resolvePrice("ai-commercial-from"), /350,000/);
-  assert.match(resolvePrice("brand-launch"), /900,000/);
+test("price tokens never show a figure", () => {
+  for (const token of ["starter-retainer", "ai-commercial-from", "brand-launch"] as const) assert.doesNotMatch(resolvePrice(token), /[₦$\d]/);
 });
 
 test("a clean post passes every blocking check", () => {

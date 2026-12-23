@@ -183,12 +183,11 @@
  ],
  "SECTION_SUB": "Five creative services, run as monthly retainers and content systems, never per-asset deliverables.",
  "AWARDS_INTRO": "The same four stages sit under every commercial, UGC series and photography set we produce.",
- "PLANS_INTRO": "Three monthly retainers for ongoing content, plus one-off projects below. Switch between naira and US dollars with the toggle. International clients are invoiced in USD. Prices exclude taxes. Organic usage is included. Paid-ad licensing is included on Scale and is an add-on on the other plans.",
+ "PLANS_INTRO": "Three monthly retainers for ongoing content, plus one-off projects. International clients are invoiced in USD. Organic usage is included. Paid-ad licensing is included on Scale and is an add-on on the other plans.",
  "PLANS": [
   [
    "starter retainer",
    "A steady stream of AI UGC and product visuals for one platform.",
-   "₦150,000",
    [
     "4 vertical videos, 15–30 seconds",
     "8 high-resolution AI product or lifestyle stills",
@@ -196,13 +195,11 @@
     "2 revision rounds per batch",
     "Billed monthly"
    ],
-   false,
-   "$280"
+   false
   ],
   [
    "growth retainer",
    "A content system for brands running organic and paid on two platforms.",
-   "₦350,000",
    [
     "8 vertical videos, 15–30 seconds",
     "16 high-resolution AI stills",
@@ -210,13 +207,11 @@
     "2 platforms, monthly creative review",
     "2 revision rounds per batch"
    ],
-   true,
-   "$650"
+   true
   ],
   [
    "scale retainer",
    "The full creative system: a monthly commercial plus always-on content.",
-   "₦750,000",
    [
     "1 AI commercial (30s) with cutdowns every month",
     "12 vertical videos, 15–30 seconds",
@@ -224,8 +219,7 @@
     "Paid-ad usage rights included",
     "3 platforms, dedicated creative lead"
    ],
-   false,
-   "$1,400"
+   false
   ]
  ],
  "BLOGS": [
@@ -258,9 +252,9 @@
  "BLOGS_LISTED": 6,
  "POSTS": {
   "identity-lock-explained-faces-products-garments": {"groups": [["Overview", [["The short answer", ["Identity lock is the practice of describing a subject once, in writing, and reusing that description word for word in every generation so it stays identical. It applies to anything that must not drift: a face, a product, a garment. Our earlier note covers why digital humans need it; this one covers where else it matters and how we check it holds."]], ["Why AI subjects drift", ["Image models treat each generation as a fresh draw. Unless the subject is pinned down, small details wander between images: a label moves, a seam changes, a skin tone shifts. Across a set, the subject quietly becomes several different ones."]]]], ["Beyond faces", [["Products", ["For AI photography we write a product identity profile covering shape, material, colour, label and the details that must not drift. The setting, light and props change while the product stays identical. Your logo and packaging are used exactly as you supply them."]], ["Garments", ["For AI fashion imagery each garment gets a profile covering colour, cut, fabric, trim and any print or detail. The model is locked too, so one person wears the whole collection. The garment is never redesigned."]]]], ["How we check it holds", [["Compare against the reference", ["Every output is checked against the reference images and the written profile. When a result drifts, the reference is re-attached and the subject is treated as a locked asset instead of rewording the prompt."]], ["Upscale without invention", ["Stills are upscaled without invented detail and graded once as a set, so the finishing steps do not introduce changes of their own."]]]], ["Final Thoughts", [["Where it fits", ["Identity lock is the reason one digital human can appear in every ad, one product can look identical across a pack, and one collection can sit on one model. It is part of every SLIIQQUE service, and the part we are least willing to rush."]]]]], "gallery": ["ode-dropper.jpg", "fashion-suit-three-quarter.jpg"]},
-  "ai-ugc-vs-real-ugc-what-brands-actually-get": {"groups": [["Overview", [["The short answer", ["Real UGC comes from real people with real experience of your product. AI UGC is the same short-form, creator-style format presented by a synthetic digital human. They do different jobs, and a brand that treats them as interchangeable will be disappointed by one of them."]], ["What AI UGC is", ["AI UGC is UGC-style short-form video, the casual creator look used in TikTok and Reels ads, presented by a photorealistic AI-generated person. At SLIIQQUE the person is a digital human with a permanent identity profile, exclusive to the client."]]]], ["What each gives you", [["What real creators give you", ["Lived experience, an existing audience, spontaneity and genuine testimonials. If a claim in an ad is about what it is like to use your product, a real customer is the honest source."]], ["What AI UGC gives you", ["Consistency and volume. The same on-screen person appears in every ad, so a brand can test many hooks and formats without booking, briefing and chasing a new creator each time. Retainers start at ₦150,000 (US$280) a month, and a custom digital human is ₦150,000 (US$280)."]], ["What AI UGC does not give you", ["A real customer. SLIIQQUE does not produce fake reviews or testimonials presented as genuine, and does not present a digital human as a real customer. Use AI UGC for explainers, product demonstrations, offers and hooks, not for invented experience."]]]], ["Choosing and disclosing", [["A simple split", ["Use real creators where credibility depends on a real person's experience. Use AI UGC where the job is presenting the product, the offer or the hook at volume, with one consistent face. Many brands run both."]], ["Disclosure", ["You are responsible for any AI or synthetic-media labels a platform or the law requires. SLIIQQUE supplies suggested disclosure wording on request."]]]], ["Final Thoughts", [["Be clear about the job", ["The question is not which is better. It is what the ad is claiming and who can honestly make that claim. See the AI UGC page in Lagos for scope and pricing, or send a brief."]]]]], "gallery": ["digital-human-woman-lifestyle.jpg", "digital-human-portrait-wide.jpg"]},
-  "how-much-does-an-ai-commercial-cost-in-lagos": {"groups": [["Overview", [["The short answer", ["SLIIQQUE AI commercials start from ₦350,000 (US$650) for a 30 to 60 second spot with platform cutdowns, a high-resolution master, two revision rounds and commercial usage rights. Delivery is 7 days from the deposit and all required materials. Larger scopes are quoted after a brief, and prices exclude taxes."]], ["What an AI commercial is", ["An AI commercial is a short cinematic advertisement produced with AI image and video tools under human art direction, without a conventional film shoot. The craft is in the direction: storyboard, identity lock, grade and sound."]]]], ["What the price covers", [["Inside the ₦350,000 scope", ["A nine-panel storyboard agreed before any motion is made. AI production with product and character identity locked across shots. One colour grade across the piece. Sound and music, with captions where needed. Vertical 9:16, square 1:1 and landscape 16:9 cutdowns."]], ["Usage rights", ["One-off projects include commercial usage, including paid media, assigned to you on full payment. You are responsible for any AI or synthetic-media labels a platform or law requires, and SLIIQQUE supplies suggested wording on request."]], ["What changes the price", ["Longer running times, more hero spots, extra videos or stills, extra revision rounds and rush delivery. Rush is +50%, an extra video is ₦40,000 (US$75) and an extra revision round is ₦15,000 (US$30)."]]]], ["Retainer or one-off", [["One-off commercial", ["Choose a one-off AI Commercial when you have a single launch or campaign moment and want a finished hero spot with cutdowns."]], ["Monthly retainer", ["Retainers run from ₦150,000 (US$280) to ₦750,000 (US$1,400) a month. The top tier includes a monthly commercial plus always-on content. For a launch with concept, art direction, commercial, UGC-style videos and stills together, the Brand Launch Campaign is ₦900,000 (US$1,700) over 21 days."]]]], ["Final Thoughts", [["Compare like for like", ["Whatever you compare it with, ask for a written quote that lists running time, cutdowns, revisions, usage rights and delivery date. Then the price comparison means something. See the AI commercials page in Lagos for scope, or send a brief."]]]]], "gallery": ["ode-wide.jpg", "ode-profile.jpg"]},
-  "ai-product-photography-vs-studio-shoot-cost-turnaround": {"groups": [["Overview", [["The short answer", ["AI product photography suits catalogues, product pages, ads and social content, and it is quicker and cheaper to brief than a studio shoot. A traditional shoot is still the better tool when the exact physical product must be documented. This note sets out how SLIIQQUE decides between the two for brands in Lagos and beyond."]], ["What a studio shoot gives you", ["A conventional shoot photographs the real object under real light. That is the right method when fit, fabric drape, true colour or a physical texture has to be shown exactly as it is, and when a marketplace requires unretouched photography of the item."]]]], ["Cost and turnaround", [["What AI photography costs at SLIIQQUE", ["The Product Photo Pack is ₦75,000 (US$140) for 5 SKUs with 3 styled high-resolution images each, delivered in 5 working days. Monthly retainers from ₦150,000 (US$280) include stills alongside video. Prices exclude taxes."]], ["What to compare it with", ["Ask any studio you are considering for a quote that lists the same things: number of SKUs, styled images per SKU, usage rights, revision rounds and delivery date. Studio fees, model and prop hire, and location costs vary widely, so compare a written quote against the Product Photo Pack line by line rather than relying on a general figure."]], ["Where the time goes", ["With AI photography there is no booking, travel or set build. The work is the product profile, the styling direction and the grade. Delivery depends on how quickly you send clear photos of the product from several angles and sign off the direction."]]]], ["Choosing between them", [["Use AI photography when", ["You need styled images for many SKUs, lifestyle scenes without a studio, models and props, or fresh visuals for product pages, marketplaces, ads and social feeds. SLIIQQUE writes a permanent profile of the product so its shape, material, colour and label stay identical across scenes."]], ["Use a studio shoot when", ["The exact garment, fit or texture must be documented, or a platform requires unretouched photographs. SLIIQQUE will tell you when a traditional shoot is the better choice."]]]], ["Final Thoughts", [["Start from the use", ["Decide where the images will live, then pick the method. Many brands use both: a studio shoot for the hero SKU and AI photography for the range. See the AI product photography page for scope, or send a brief."]]]]], "gallery": ["ode-dropper.jpg", "digital-human-fabric-detail.jpg"]},
+  "ai-ugc-vs-real-ugc-what-brands-actually-get": {"groups": [["Overview", [["The short answer", ["Real UGC comes from real people with real experience of your product. AI UGC is the same short-form, creator-style format presented by a synthetic digital human. They do different jobs, and a brand that treats them as interchangeable will be disappointed by one of them."]], ["What AI UGC is", ["AI UGC is UGC-style short-form video, the casual creator look used in TikTok and Reels ads, presented by a photorealistic AI-generated person. At SLIIQQUE the person is a digital human with a permanent identity profile, exclusive to the client."]]]], ["What each gives you", [["What real creators give you", ["Lived experience, an existing audience, spontaneity and genuine testimonials. If a claim in an ad is about what it is like to use your product, a real customer is the honest source."]], ["What AI UGC gives you", ["Consistency and volume. The same on-screen person appears in every ad, so a brand can test many hooks and formats without booking, briefing and chasing a new creator each time."]], ["What AI UGC does not give you", ["A real customer. SLIIQQUE does not produce fake reviews or testimonials presented as genuine, and does not present a digital human as a real customer. Use AI UGC for explainers, product demonstrations, offers and hooks, not for invented experience."]]]], ["Choosing and disclosing", [["A simple split", ["Use real creators where credibility depends on a real person's experience. Use AI UGC where the job is presenting the product, the offer or the hook at volume, with one consistent face. Many brands run both."]], ["Disclosure", ["You are responsible for any AI or synthetic-media labels a platform or the law requires. SLIIQQUE supplies suggested disclosure wording on request."]]]], ["Final Thoughts", [["Be clear about the job", ["The question is not which is better. It is what the ad is claiming and who can honestly make that claim. See the AI UGC page in Lagos for scope, or send a brief."]]]]], "gallery": ["digital-human-woman-lifestyle.jpg", "digital-human-portrait-wide.jpg"]},
+  "how-much-does-an-ai-commercial-cost-in-lagos": {"groups": [["Overview", [["The short answer", ["SLIIQQUE quotes each AI commercial to its brief. A standard spot runs 30 to 60 seconds with platform cutdowns, a high-resolution master, two revision rounds and commercial usage rights. Delivery is 7 days from the deposit and all required materials."]], ["What an AI commercial is", ["An AI commercial is a short cinematic advertisement produced with AI image and video tools under human art direction, without a conventional film shoot. The craft is in the direction: storyboard, identity lock, grade and sound."]]]], ["What a quote covers", [["Inside the standard scope", ["A nine-panel storyboard agreed before any motion is made. AI production with product and character identity locked across shots. One colour grade across the piece. Sound and music, with captions where needed. Vertical 9:16, square 1:1 and landscape 16:9 cutdowns."]], ["Usage rights", ["One-off projects include commercial usage, including paid media, assigned to you on full payment. You are responsible for any AI or synthetic-media labels a platform or law requires, and SLIIQQUE supplies suggested wording on request."]], ["What changes the cost", ["Longer running times, more hero spots, extra videos or stills, extra revision rounds and rush delivery. Add-on fees are set out in the Studio Policies."]]]], ["Retainer or one-off", [["One-off commercial", ["Choose a one-off AI Commercial when you have a single launch or campaign moment and want a finished hero spot with cutdowns."]], ["Monthly retainer", ["Monthly retainers come in three sizes, and the top one includes a monthly commercial plus always-on content. For a launch with concept, art direction, commercial, UGC-style videos and stills together, ask about the 21 day Brand Launch Campaign."]]]], ["Final Thoughts", [["Compare like for like", ["Whatever you compare it with, ask for a written quote that lists running time, cutdowns, revisions, usage rights and delivery date. Then the comparison means something. See the AI commercials page in Lagos for scope, or send a brief."]]]]], "gallery": ["ode-wide.jpg", "ode-profile.jpg"]},
+  "ai-product-photography-vs-studio-shoot-cost-turnaround": {"groups": [["Overview", [["The short answer", ["AI product photography suits catalogues, product pages, ads and social content, and it is quicker and cheaper to brief than a studio shoot. A traditional shoot is still the better tool when the exact physical product must be documented. This note sets out how SLIIQQUE decides between the two for brands in Lagos and beyond."]], ["What a studio shoot gives you", ["A conventional shoot photographs the real object under real light. That is the right method when fit, fabric drape, true colour or a physical texture has to be shown exactly as it is, and when a marketplace requires unretouched photography of the item."]]]], ["Cost and turnaround", [["What AI photography includes at SLIIQQUE", ["The Product Photo Pack covers 5 SKUs with 3 styled high-resolution images each, delivered in 5 working days. Monthly retainers include stills alongside video. Each is quoted to your brief."]], ["What to compare it with", ["Ask any studio you are considering for a quote that lists the same things: number of SKUs, styled images per SKU, usage rights, revision rounds and delivery date. Studio fees, model and prop hire, and location costs vary widely, so compare a written quote against the Product Photo Pack line by line rather than relying on a general figure."]], ["Where the time goes", ["With AI photography there is no booking, travel or set build. The work is the product profile, the styling direction and the grade. Delivery depends on how quickly you send clear photos of the product from several angles and sign off the direction."]]]], ["Choosing between them", [["Use AI photography when", ["You need styled images for many SKUs, lifestyle scenes without a studio, models and props, or fresh visuals for product pages, marketplaces, ads and social feeds. SLIIQQUE writes a permanent profile of the product so its shape, material, colour and label stay identical across scenes."]], ["Use a studio shoot when", ["The exact garment, fit or texture must be documented, or a platform requires unretouched photographs. SLIIQQUE will tell you when a traditional shoot is the better choice."]]]], ["Final Thoughts", [["Start from the use", ["Decide where the images will live, then pick the method. Many brands use both: a studio shoot for the hero SKU and AI photography for the range. See the AI product photography page for scope, or send a brief."]]]]], "gallery": ["ode-dropper.jpg", "digital-human-fabric-detail.jpg"]},
   "why-every-digital-human-needs-a-character-lock": {
    "groups": [
     [
@@ -505,13 +499,13 @@
       [
        "Retainers for ongoing content",
        [
-        "Our monthly retainers start at ₦150,000 (US$280) for four vertical videos and eight high-resolution stills, move to ₦350,000 (US$650) for eight videos, sixteen stills and a locked digital human, and reach ₦750,000 (US$1,400) for a monthly commercial plus always-on content."
+        "Our Starter retainer covers four vertical videos and eight high-resolution stills a month, Growth covers eight videos, sixteen stills and a locked digital human, and Scale adds a monthly commercial plus always-on content."
        ]
       ],
       [
        "Projects with a fixed scope",
        [
-        "For one-off work we quote a fixed scope: an AI commercial from ₦350,000 (US$650), a product photo pack at ₦75,000 (US$140), a custom digital human at ₦150,000 (US$280), or a 21-day brand launch campaign at ₦900,000 (US$1,700). A 50% deposit starts the work and 50% is due on delivery."
+        "For one-off work we quote a fixed scope: an AI commercial, a product photo pack, a custom digital human or a 21-day brand launch campaign. A 50% deposit starts the work and 50% is due on delivery."
        ]
       ]
      ]
@@ -653,7 +647,7 @@
    ],
    [
     "do you sell single assets?",
-    "Mostly no. Ongoing work runs as monthly retainers from ₦150,000 (US$280). One-off projects are fixed-scope: an AI commercial from ₦350,000 (US$650), a product photo pack at ₦75,000 (US$140), a custom digital human at ₦150,000 (US$280) and a brand launch campaign at ₦900,000 (US$1,700)."
+    "Mostly no. Ongoing work runs as monthly retainers, and one-off projects are fixed-scope: an AI commercial, a product photo pack, a custom digital human or a brand launch campaign. If none fit, ask for your own mix. Every quote is written to your brief and sent within one working day."
    ],
    [
     "how does payment work?",
@@ -664,12 +658,12 @@
     "On full payment, the final deliverables created for you are assigned to you. We keep our pre-existing tools, models and workflows, and license them to you as they appear inside your deliverables."
    ],
    [
-    "what do add-ons cost?",
-    "Extra videos are ₦40,000 (US$75) each, extra stills ₦5,000 (US$10) and extra revision rounds ₦15,000 (US$30). Paid-ad licensing is +30% of the monthly fee where it is not already included, and rush delivery is +50%. Prices exclude taxes."
+    "what about add-ons?",
+    "Extra videos, stills and revision rounds, paid-ad licensing and rush delivery are available as add-ons. Their fees are set out in the Studio Policies."
    ],
    [
     "do you work with international clients?",
-    "Yes. We are based in Lagos and work with clients worldwide. International clients are quoted and invoiced in US dollars from our USD price list, paid by international bank transfer. Our Terms & Conditions and Studio Policies set out revisions, delivery, usage rights and cancellation."
+    "Yes. We are based in Lagos and work with clients worldwide. International clients are quoted and invoiced in US dollars, paid by international bank transfer. Our Terms & Conditions and Studio Policies set out revisions, delivery, usage rights and cancellation."
    ],
    [
     "what if the scope changes?",
@@ -705,9 +699,9 @@
    "Something else"
   ],
   "budgets": [
-   "Starter retainer - ₦150,000 / $280 per month",
-   "Growth retainer - ₦350,000 / $650 per month",
-   "Scale retainer - ₦750,000 / $1,400 per month",
+   "Starter retainer",
+   "Growth retainer",
+   "Scale retainer",
    "A one-off project",
    "Not sure yet, let’s talk"
   ]
@@ -771,30 +765,22 @@
   [
    "AI Commercial",
    "30–60 second spot, 7 days",
-   "Storyboard, AI production, one grade, sound and platform cutdowns, delivered as a high-resolution master. Two revision rounds.",
-   "from ₦350,000",
-   "from $650"
+   "Storyboard, AI production, one grade, sound and platform cutdowns, delivered as a high-resolution master. Two revision rounds."
   ],
   [
    "Product Photo Pack",
    "5 SKUs, 3 styled stills each",
-   "High-resolution product and lifestyle stills with the product held consistent across every frame. Delivered in 5 working days.",
-   "₦75,000",
-   "$140"
+   "High-resolution product and lifestyle stills with the product held consistent across every frame. Delivered in 5 working days."
   ],
   [
    "Custom Digital Human",
    "Identity-locked, 3 days",
-   "A photorealistic AI person built from your brief, with a permanent identity profile you can reuse across every ad.",
-   "₦150,000",
-   "$280"
+   "A photorealistic AI person built from your brief, with a permanent identity profile you can reuse across every ad."
   ],
   [
    "Brand Launch Campaign",
    "21-day launch system",
-   "Concept and art direction, one 30-second AI commercial with cutdowns, six UGC-style videos and 20 launch stills.",
-   "₦900,000",
-   "$1,700"
+   "Concept and art direction, one 30-second AI commercial with cutdowns, six UGC-style videos and 20 launch stills."
   ]
  ],
  "PROJECTS_INTRO": "Fixed scope, fixed price. Every project includes two revision rounds and full commercial usage rights."

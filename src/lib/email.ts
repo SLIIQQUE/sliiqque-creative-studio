@@ -154,7 +154,7 @@ export function contactInquiryEmail(f: ContactFields): { subject: string; html: 
     fieldRow("Email", `<a href="mailto:${encodeURIComponent(f.email)}" style="color:${ACCENT};font-weight:700;text-decoration:none;">${escapeHtml(f.email)}</a>`),
     fieldRow("Phone", escapeHtml(f.phone || "—")),
     fieldRow("Project type", escapeHtml(f.type || "—")),
-    fieldRow("Budget range", escapeHtml(f.budget || "-"), !f.message && !f.source),
+    fieldRow("Interested in", escapeHtml(f.budget || "-"), !f.message && !f.source),
     ...(f.source ? [fieldRow("Came from", escapeHtml(f.source), !f.message)] : []),
   ].join("");
   const body = f.message ? rows + messageRow(f.message) : rows;
@@ -174,7 +174,7 @@ export function contactInquiryEmail(f: ContactFields): { subject: string; html: 
     `Email: ${f.email}`,
     `Phone: ${f.phone || "—"}`,
     `Project type: ${f.type || "—"}`,
-    `Budget range: ${f.budget || "—"}`,
+    `Interested in: ${f.budget || "-"}`,
     f.source ? `Came from: ${f.source}` : "",
     f.message ? `Message: ${f.message}` : "",
     "",

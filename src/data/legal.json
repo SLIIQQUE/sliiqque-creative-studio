@@ -56,9 +56,9 @@
     "h": "5. Fees, currency and taxes",
     "blocks": [
      [
-      "Prices are published in Nigerian naira (NGN) and US dollars (USD). Nigerian clients are invoiced in NGN. International clients are invoiced in USD. The currency and amount on your accepted quote are fixed for that Order.",
+      "Prices are quoted in Nigerian naira (NGN) or US dollars (USD). Nigerian clients are invoiced in NGN. International clients are invoiced in USD. The currency and amount on your accepted quote are fixed for that Order.",
       "All fees exclude taxes, duties, withholding and bank charges. You are responsible for any taxes that apply to you, and for transfer fees so that we receive the full invoiced amount.",
-      "Published prices are launch prices and may change for new Orders. Changes to an active retainer need 30 days’ written notice."
+      "Prices are quoted for each new Order and may differ between Orders. Changes to an active retainer need 30 days’ written notice."
      ]
     ]
    },
@@ -362,7 +362,7 @@
     "h": "9. Currency, international clients and taxes",
     "blocks": [
      [
-      "Nigerian clients are priced in NGN. International clients are priced in US dollars (USD), using the USD price list.",
+      "Nigerian clients are priced in NGN. International clients are priced in US dollars (USD).",
       "The currency and amount on your accepted quote are fixed for that Order and are not adjusted for exchange-rate movement.",
       "Prices exclude taxes, duties and withholding. You are responsible for taxes that apply to you.",
       "We may decline an engagement where doing so would breach law, sanctions or export rules."
@@ -638,7 +638,7 @@
     "blocks": [
      "This website uses cookies and similar technologies for two purposes.",
      [
-      "Needed to work: it remembers in your browser session that you confirmed you are 18 or older on age-gated pages; it keeps in your browser session the campaign or referrer that brought you here so an enquiry you send can be linked to it; on the pricing page it remembers your chosen currency; and it remembers your cookie choice in your browser. None of these identify you.",
+      "Needed to work: it remembers in your browser session that you confirmed you are 18 or older on age-gated pages; it keeps in your browser session the campaign or referrer that brought you here so an enquiry you send can be linked to it; and it remembers your cookie choice in your browser. None of these identify you.",
       "Analytics, only if you accept: when you first visit, a banner asks whether you accept analytics cookies. If you choose Decline, or do nothing, no analytics script is loaded and no analytics cookies are set. If you choose Accept, we load Google Analytics 4, which sets the cookies _ga (distinguishes visitors, up to two years) and _ga_ followed by an identifier (keeps session state, up to two years) to count visits and see which pages and campaigns bring visitors. It does not receive your name or email address from the website."
      ],
      "You can change your choice at any time with \"Cookie settings\" in the footer. Declining or withdrawing consent stops further analytics and removes the analytics cookies we can reach from this site. You can also block or delete cookies in your browser settings or use Google's Analytics opt-out add-on. We do not use advertising, remarketing or third-party marketing cookies. If we add them, we will update this policy first and ask for consent."

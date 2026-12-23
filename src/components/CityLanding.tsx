@@ -1,3 +1,4 @@
+import QuoteButtons from "@/components/pricing/QuoteButtons";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import FaqList from "@/components/FaqList";
@@ -24,15 +25,13 @@ export type CityLandingProps = {
   /** One extra section, e.g. the comparison with the alternative */
   extra: { title: string; body: ReactNode };
   faqs: Faq[];
-  /** Offers in the schema, one NGN and one USD */
-  offer: { name: string; ngn: string; usd: string };
   related: ReactNode;
   /** Shown when the service has no gallery of its own */
   gallery?: { id: string; alt: string }[];
   conceptNote?: ReactNode;
 };
 
-/** A Lagos-intent landing page built on a service page's own data, so prices and scope never drift from it. */
+/** A Lagos-intent landing page built on a service page's own data, so scope and timelines never drift from it. */
 export default function CityLanding(p: CityLandingProps) {
   const S = serviceBySlug(p.service)!;
   const gallery = S.gallery ?? p.gallery;
@@ -51,15 +50,11 @@ export default function CityLanding(p: CityLandingProps) {
             url: abs(p.path),
             provider: { "@id": ORG_ID },
             areaServed: [{ "@type": "City", name: "Lagos" }, { "@type": "Country", name: "Nigeria" }],
-            offers: [
-              { "@type": "Offer", name: `${p.offer.name} (NGN)`, priceCurrency: "NGN", price: p.offer.ngn, url: abs("/pricing") },
-              { "@type": "Offer", name: `${p.offer.name} (USD)`, priceCurrency: "USD", price: p.offer.usd, url: abs("/pricing") },
-            ],
           },
           faqSchema(p.faqs),
         ]}
       />
-      <PageHero h1={p.h1} sub={`${S.priceLabel} ${S.priceNgn} (${S.priceUsd}) · ${S.timeline}`} className="page-hero--legal" h1Class="t-h3" breadcrumb={breadcrumb} />
+      <PageHero h1={p.h1} sub={`Quoted to your brief · ${S.timeline}`} className="page-hero--legal" h1Class="t-h3" breadcrumb={breadcrumb} />
       <section className="sec legal">
         <Reveal className="split">
           <h2 className="t-h4">The short answer</h2>
@@ -91,10 +86,11 @@ export default function CityLanding(p: CityLandingProps) {
           <div><ol className="steps">{S.how.map(([t, d]) => <li key={t}><strong>{t}.</strong> {d}</li>)}</ol></div>
         </Reveal>
         <Reveal className="split">
-          <h2 className="t-h4">Pricing and timeline</h2>
+          <h2 className="t-h4">Quote and timeline</h2>
           <div>
-            <p><strong>{S.priceLabel}:</strong> {S.priceNgn} for Nigerian clients, {S.priceUsd} for international clients. Timeline: {S.timeline}.</p>
-            <p>Prices exclude taxes. Two revision rounds are included. See <Link href="/pricing">all retainers and projects</Link>, the <Link href="/policies">Studio Policies</Link> and the <Link href="/terms">Terms &amp; Conditions</Link>.</p>
+            <p>Every quote is written to your brief and sent within one working day. Timeline: {S.timeline}.</p>
+            <QuoteButtons subject={S.name} start />
+            <p>Quotes exclude taxes. Two revision rounds are included. See <Link href="/pricing">all retainers and projects</Link>, the <Link href="/policies">Studio Policies</Link> and the <Link href="/terms">Terms &amp; Conditions</Link>.</p>
             {p.conceptNote}
           </div>
         </Reveal>

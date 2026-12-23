@@ -4,7 +4,7 @@ export type Term = { term: string; def: string };
 export const GLOSSARY: Term[] = [
   {
     term: "AI commercial",
-    def: "A short, cinematic advertisement produced with AI image and video tools under human art direction, without a conventional film shoot. SLIIQQUE storyboards, builds, grades and cuts 30 to 60 second AI commercials, starting from ₦350,000 (US$650) with a 7 day turnaround.",
+    def: "A short, cinematic advertisement produced with AI image and video tools under human art direction, without a conventional film shoot. SLIIQQUE storyboards, builds, grades and cuts 30 to 60 second AI commercials, with a 7 day turnaround.",
   },
   {
     term: "AI UGC",
@@ -12,7 +12,7 @@ export const GLOSSARY: Term[] = [
   },
   {
     term: "Digital human",
-    def: "A photorealistic, AI-generated person built for a brand, with a permanent identity profile so the same person appears consistently across every ad. A custom digital human from SLIIQQUE is ₦150,000 (US$280).",
+    def: "A photorealistic, AI-generated person built for a brand, with a permanent identity profile so the same person appears consistently across every ad.",
   },
   {
     term: "Identity lock",
@@ -32,14 +32,14 @@ export const GLOSSARY: Term[] = [
   },
   {
     term: "Retainer",
-    def: "A recurring monthly plan, from ₦150,000 (US$280), under which SLIIQQUE delivers a batch of content (commercials, UGC-style videos and stills) on an agreed monthly schedule rather than as a single one-off project.",
+    def: "A recurring monthly plan under which SLIIQQUE delivers a batch of content (commercials, UGC-style videos and stills) on an agreed monthly schedule rather than as a single one-off project.",
   },
   {
     term: "Product Photo Pack",
-    def: "SLIIQQUE's AI product photography package: 5 SKUs with 3 styled, high-resolution images each, with the product held consistent in every frame, for ₦75,000 (US$140), delivered in 5 working days.",
+    def: "SLIIQQUE's AI product photography package: 5 SKUs with 3 styled, high-resolution images each, with the product held consistent in every frame, delivered in 5 working days.",
   },
   {
     term: "Brand Launch Campaign",
-    def: "SLIIQQUE's 21 day, ₦900,000 (US$1,700) package for a new product or brand: concept and art direction, one 30 second AI commercial with cutdowns, six UGC-style videos and 20 launch stills, all produced as one system with locked identities and one grade.",
+    def: "SLIIQQUE's 21 day package for a new product or brand: concept and art direction, one 30 second AI commercial with cutdowns, six UGC-style videos and 20 launch stills, all produced as one system with locked identities and one grade.",
   },
 ];

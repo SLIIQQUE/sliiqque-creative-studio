@@ -11,7 +11,7 @@ import HeroReel from "./HeroReel";
 import LagosTime from "./LagosTime";
 import { BlogCard, WorkCard } from "./cards";
 import { Btn, SecHead } from "./ui";
-import { ABOUT, HERO, HOME_WORKS, PLANS, PLANS_INTRO, PROCESS_ROWS, PROJECT_ROWS, PROJECTS_INTRO, AWARDS_INTRO, SECTION_SUB } from "@/lib/data";
+import { ABOUT, HERO, HOME_WORKS, PROCESS_ROWS, AWARDS_INTRO, SECTION_SUB } from "@/lib/data";
 import { HOME_FAQ } from "@/data/services";
 import { getJournalCards } from "@/lib/journal";
 import { getHeroFrames } from "@/lib/hero";
@@ -28,16 +28,15 @@ const PRODUCE_REST = PRODUCE_WORDS.join(" ");
 const REST = AFTER.join(". ");
 const PARTS = (REST.match(/systems, (.+?) assets/)?.[1] ?? "").split(/, | and /).filter(Boolean).map((x, i, a) => (i === a.length - 1 ? `${x} assets` : x));
 
-/** Plain-language answer to "what is this studio?", the passage search engines, assistants and voice read first. Price comes from PLANS, never retyped. */
-const [STARTER] = PLANS;
-const ANSWER = `SLIIQQUE Studio is a creative studio in Lagos, Nigeria. It produces AI commercials, AI UGC and digital humans, AI product photography and fashion imagery for brands in Nigeria, Africa and worldwide. Monthly retainers start at ${STARTER[2]} or ${STARTER[5]}, and every project begins with a scoped brief.`;
+/** Plain-language answer to "what is this studio?", the passage search engines, assistants and voice read first. */
+const ANSWER = `SLIIQQUE Studio is a creative studio in Lagos, Nigeria. It produces AI commercials, AI UGC and digital humans, AI product photography and fashion imagery for brands in Nigeria, Africa and worldwide. Every project begins with a scoped brief and a quote written to it.`;
 
 /** Phrases picked out inside the answer paragraph. The text stays one plain sentence run for crawlers and voice. */
 const KEY_TERMS = /(AI commercials|AI UGC and digital humans|AI product photography|fashion imagery)/;
 const FACTS: [label: string, value: string, note: string][] = [
   ["Based in", "Lagos", "Nigeria"],
   ["Works with", "Brands", "Nigeria, Africa and worldwide"],
-  ["Retainers from", STARTER[2], `or ${STARTER[5]} a month`],
+  ["Quotes", "1 day", "one working day, written to your brief"],
   ["Every project", "Scoped brief", "agreed before any production"],
 ];
 
@@ -198,7 +197,7 @@ export default async function Home() {
 
       <Awards id="process" index={`${n(4)} / Process`} title="how it gets made" intro={AWARDS_INTRO} rows={PROCESS_ROWS} tone="night" ghost="Process" />
 
-      <Pricing index={`${n(5)} / Investment`} plans={PLANS} plansIntro={PLANS_INTRO} projects={PROJECT_ROWS} projectsIntro={PROJECTS_INTRO} />
+      <Pricing index={`${n(5)} / Investment`} />
 
       <section className="sec" id="ecosystem">
         <div className="container">
@@ -217,7 +216,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <FaqList faqs={HOME_FAQ} id="faq" title="questions people ask" index={`${n(7)} / Questions`} last={false} intro="Short answers on what SLIIQQUE makes, what it costs and how it works." />
+      <FaqList faqs={HOME_FAQ} id="faq" title="questions people ask" index={`${n(7)} / Questions`} last={false} intro="Short answers on what SLIIQQUE makes, how quoting works and how it runs." />
 
       <section className="sec sec--last" id="blogs">
         <div className="container">
