@@ -8,14 +8,6 @@ import styles from "./pricing/pricing.module.css";
 
 const BREADCRUMB = [{ name: "Home", path: "/" }, { name: "Pricing", path: "/pricing" }];
 
-const PAYMENT_TERMS = [
-  ["Projects", "50% deposit to start, 50% on delivery."],
-  ["Retainers", "Billed monthly in advance."],
-  ["Currency", "Naira for Nigerian clients, US dollars for international clients."],
-  ["Taxes", "Quotes exclude taxes, duties and withholding."],
-  ["Notice", "Retainers end with 30 days' written notice."],
-];
-
 export default function PricingPage() {
   return (
     <>
@@ -55,28 +47,6 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="sec rate-sec" id="extras">
-        <div className="container">
-          <Reveal>
-            <SecHead index="04 / Terms" title="payment & terms" aside={<p>The terms that apply to every plan. Revision and add-on fees are set out in the <Link href="/policies">Studio Policies</Link>.</p>} />
-          </Reveal>
-          <Reveal className="rate-terms">
-            <div className="rate-terms__col">
-              <dl className="rate-terms__list">
-                {PAYMENT_TERMS.map(([dt, dd]) => (
-                  <div className="rate-terms__row" key={dt}>
-                    <dt>{dt}</dt>
-                    <dd>{dd}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          </Reveal>
-          <Reveal className="rate-footnote">
-            <p><strong>No logo design.</strong> SLIIQQUE works from the brand assets you supply.</p>
-          </Reveal>
-        </div>
-      </section>
     </>
   );
 }
