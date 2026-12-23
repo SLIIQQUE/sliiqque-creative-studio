@@ -15,6 +15,23 @@ const ROWS = [
 
 export default function CompareTable() {
   return (
+    <>
+    <div className={styles.stack}>
+      {PLANS.map(([name, , , featured], i) => (
+        <article key={name} className={featured ? `${styles.plan} ${styles.planDark}` : styles.plan}>
+          <h3>{name}</h3>
+          <dl>
+            {ROWS.map(([label, ...cells]) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>{cells[i]}</dd>
+              </div>
+            ))}
+          </dl>
+          <QuoteButtons subject={name} />
+        </article>
+      ))}
+    </div>
     <div className={styles.scroll}>
       <table className={styles.table}>
         <thead>
@@ -39,5 +56,6 @@ export default function CompareTable() {
         </tbody>
       </table>
     </div>
+    </>
   );
 }

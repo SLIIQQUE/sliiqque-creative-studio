@@ -58,3 +58,22 @@
   .projects, .mix { grid-template-columns: minmax(0, 1fr); }
   .summary { position: static; }
 }
+
+/* Phones get one card per retainer: a four-column table does not fit. */
+.stack { display: none; }
+.plan { display: flex; flex-direction: column; gap: 16px; padding: 24px; border-radius: var(--radius-card); background: var(--card); color: var(--ink); }
+.plan h3 { margin: 0; font-family: var(--font-display); font-weight: 800; text-transform: uppercase; font-size: var(--fs-h5); }
+.plan dl { margin: 0; }
+.plan dl div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.plan dt { color: var(--text); }
+.plan dd { margin: 0; font-weight: 700; text-align: right; }
+.plan .secondary { border-color: currentColor; color: inherit; }
+.planDark { background: var(--ink); color: #fff; }
+.planDark dl div { border-color: var(--night-line); }
+.planDark dt { color: #c9c7c2; }
+.planDark .primary { background: var(--accent); color: var(--ink); }
+
+@media (max-width: 760px) {
+  .stack { display: grid; gap: 16px; }
+  .scroll { display: none; }
+}
