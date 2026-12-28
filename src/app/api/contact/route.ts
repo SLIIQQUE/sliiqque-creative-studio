@@ -48,7 +48,8 @@ export async function POST(request: Request) {
     : contactInquiryEmail({ name: body.name, email, phone: body.phone, type: body.type, budget: body.budget, message: body.message, source });
 
   try {
-    await resend.emails.send({
+    // Resend returns API failures as `error` instead of throwing, so it must be checked.
+    const { error } = await resend.emails.send({
       // Must be a verified sending domain in Resend (or the shared onboarding@resend.dev sandbox
       // address, which only delivers to the Resend account's own email, while testing).
       from: process.env.RESEND_FROM || "SLIIQQUE Studio site <onboarding@resend.dev>",
@@ -58,6 +59,7 @@ export async function POST(request: Request) {
       html,
       text,
     });
+    if (error) throw new Error(`${error.name}: ${error.message}`);
     return Response.json({ ok: true });
   } catch (err) {
     console.error("Resend send failed:", err);
