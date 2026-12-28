@@ -186,8 +186,29 @@ export function contactInquiryEmail(f: ContactFields): { subject: string; html: 
   return { subject: `New project inquiry from ${name}`, html, text };
 }
 
-export function newsletterSignupEmail(email: string, source = ""): { subject: string; html: string; text: string } {
+/** Sent to the visitor, so it carries no address or campaign detail beyond the link itself. */
+export function newsletterConfirmEmail(link: string): { subject: string; html: string; text: string } {
+  const ignore = "The link works for seven days. If you did not ask for this, ignore this email and you will not be added.";
+  const html = shell({
+    preheader: "One click and you are on the list.",
+    eyebrowLabel: "Journal",
+    heading: "Confirm your sign-up.",
+    bodyHtml:
+      `<tr><td style="padding-top:8px;font-family:${BODY_FONT};font-size:14px;line-height:1.6;color:${TEXT};">You asked to join the SLIIQQUE journal. ${escapeHtml(SITE.news_blurb)}</td></tr>` +
+      `<tr><td>${ctaButton(link, "Confirm sign-up")}</td></tr>` +
+      `<tr><td style="padding:22px 0 18px;font-family:${BODY_FONT};font-size:12px;line-height:1.6;color:${TEXT};">${ignore}</td></tr>`,
+  });
+  const text = `You asked to join the SLIIQQUE journal. ${SITE.news_blurb}\n\nConfirm your sign-up:\n${link}\n\n${ignore}`;
+  return { subject: "Confirm your SLIIQQUE journal sign-up", html, text };
+}
+
+/** Studio notice for a confirmed subscriber. `saved` is false when Resend refused the contact. */
+export function newsletterSignupEmail(email: string, source: string, saved: boolean): { subject: string; html: string; text: string } {
   const submittedAt = new Date().toLocaleString("en-NG", { dateStyle: "medium", timeStyle: "short", timeZone: "Africa/Lagos" });
+
+  const listNote = saved
+    ? "Confirmed by email and added to the SLIIQQUE Journal segment in Resend."
+    : "Confirmed by email, but saving to Resend failed. Add this address to the SLIIQQUE Journal segment by hand.";
 
   const html = shell({
     preheader: `${email} just subscribed to the SLIIQQUE journal.`,
@@ -196,11 +217,11 @@ export function newsletterSignupEmail(email: string, source = ""): { subject: st
     bodyHtml:
       fieldRow("Email", `<a href="mailto:${encodeURIComponent(email)}" style="color:${ACCENT};font-weight:700;text-decoration:none;">${escapeHtml(email)}</a>`, !source) +
       (source ? fieldRow("Came from", escapeHtml(source), true) : "") +
-      `<tr><td style="padding-top:12px;font-family:${BODY_FONT};font-size:12px;line-height:1.6;color:${MUTED};font-style:italic;">No mailing list is wired up yet — this is a raw notification. Add this address wherever you send journal updates from.</td></tr>` +
+      `<tr><td style="padding-top:12px;font-family:${BODY_FONT};font-size:12px;line-height:1.6;color:${MUTED};font-style:italic;">${listNote}</td></tr>` +
       `<tr><td style="padding-top:14px;text-align:center;font-family:${BODY_FONT};font-size:11px;color:${MUTED};">Submitted via studio.sliiqque.space &middot; ${submittedAt} WAT</td></tr>`,
   });
 
-  const text = `New journal subscriber: ${email}\n\nNo mailing list is wired up yet — add this address wherever you send journal updates from.\n\nSubmitted via studio.sliiqque.space · ${submittedAt} WAT`;
+  const text = `New journal subscriber: ${email}\n\n${listNote}\n\nSubmitted via studio.sliiqque.space · ${submittedAt} WAT`;
 
-  return { subject: `Journal sign-up: ${email}`, html, text };
+  return { subject: `${saved ? "Journal sign-up" : "Journal sign-up, add by hand"}: ${email}`, html, text };
 }

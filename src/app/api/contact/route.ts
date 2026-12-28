@@ -1,7 +1,8 @@
 import { Resend } from "resend";
 import { SITE } from "@/lib/data";
 import { describeAttribution, type Attribution } from "@/lib/attribution";
-import { contactInquiryEmail, newsletterSignupEmail } from "@/lib/email";
+import { contactInquiryEmail } from "@/lib/email";
+import { requestConfirmation } from "@/lib/newsletter";
 
 export const runtime = "nodejs";
 
@@ -41,13 +42,14 @@ export async function POST(request: Request) {
   }
 
   const resend = new Resend(apiKey);
-  const isNewsletter = body.kind === "newsletter";
   const source = describeAttribution(body.attribution);
-  const { subject, html, text } = isNewsletter
-    ? newsletterSignupEmail(email, source)
-    : contactInquiryEmail({ name: body.name, email, phone: body.phone, type: body.type, budget: body.budget, message: body.message, source });
+  const { subject, html, text } = contactInquiryEmail({ name: body.name, email, phone: body.phone, type: body.type, budget: body.budget, message: body.message, source });
 
   try {
+    if (body.kind === "newsletter") {
+      await requestConfirmation(resend, { email, source }, apiKey);
+      return Response.json({ ok: true });
+    }
     // Resend returns API failures as `error` instead of throwing, so it must be checked.
     const { error } = await resend.emails.send({
       // Must be a verified sending domain in Resend (or the shared onboarding@resend.dev sandbox

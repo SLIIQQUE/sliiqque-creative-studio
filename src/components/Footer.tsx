@@ -96,7 +96,7 @@ export default function Footer() {
             className="footer__news"
             label="Sign up"
             kind="newsletter"
-            successMessage="You're on the list."
+            successMessage="Almost there. Check your email and confirm to join the list."
             mailtoFallback={SITE.email}
           >
             <p>{SITE.news_blurb}</p>
